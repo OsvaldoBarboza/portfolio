@@ -4,8 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#09070f">
+    <meta name="description" content="Portfólio de Osvaldo Barboza — design gráfico, motion design, fotografia, vídeo e comunicação visual desde 2007.">
     <title>Osvaldo Barboza | Portfólio</title>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -17,20 +22,24 @@
 
         <div class="container nav-container">
 
-            <a href="#inicio" class="logo">
-                Osvaldo Barboza
+            <a href="#inicio" class="logo" aria-label="Osvaldo Barboza — início">
+                
+                <span>Osvaldo Barboza</span>
             </a>
 
-            <nav>
+            <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="site-nav">
+                <span></span>
+                <span></span>
+            </button>
 
+            <nav id="site-nav" class="site-nav" aria-label="Navegação principal">
                 <a href="#inicio">Início</a>
                 <a href="#motion">Motion</a>
                 <a href="#social">Social</a>
                 <a href="#editorial">Editorial</a>
                 <a href="#sobre">Sobre</a>
                 <a href="#behance">Behance</a>
-                <a href="#contato">Contato</a>
-
+                <a href="#contato" class="nav-contact">Contato <span aria-hidden="true">↗</span></a>
             </nav>
 
         </div>
@@ -50,7 +59,7 @@
             </span>
 
             <h1>
-                Desde 2007, desenvolvendo soluções visuais para marcas, empresas e instituições.
+                Desde 2007, desenvolvendo <span class="text-gradient">soluções visuais</span> para marcas, empresas e instituições.
             </h1>
 
             <p>
@@ -64,7 +73,7 @@
             </div>
 
             <div class="hero-photo">
-                <img src="assets/img/fotoprincipal.png" alt="Osvaldo Barboza">
+                <img src="assets/img/fotoprincipal.jpg" alt="Osvaldo Barboza">
             </div>
 
         </div>
@@ -284,20 +293,20 @@
 
                     <div class="editorial-row">
 
-                        <img src="assets/img/unik/01.jpg" class="cover unik">
-                        <img src="assets/img/unik/02.jpg" class="cover unik">
-                        <img src="assets/img/unik/03.jpg" class="cover unik">
-                        <img src="assets/img/unik/04.jpg" class="cover unik">
-                        <img src="assets/img/unik/05.jpg" class="cover unik">
-                        <img src="assets/img/unik/06.jpg" class="cover unik">
-                        <img src="assets/img/unik/07.jpg" class="cover unik">
-                        <img src="assets/img/unik/08.jpg" class="cover unik">
-                        <img src="assets/img/unik/09.jpg" class="cover unik especial">
-                        <img src="assets/img/unik/10.jpg" class="cover unik">
-                        <img src="assets/img/unik/11.jpg" class="cover unik">
-                        <img src="assets/img/unik/12.jpg" class="cover unik">
-                        <img src="assets/img/unik/13.jpg" class="cover unik">
-                        <img src="assets/img/unik/14.jpg" class="cover unik">
+                        <img src="assets/img/unik/01.jpg" class="cover unik" alt="Capa de publicação editorial">
+                        <img src="assets/img/unik/02.jpg" class="cover unik" alt="Capa de publicação editorial">
+                        <img src="assets/img/unik/03.jpg" class="cover unik" alt="Capa de publicação editorial">
+                        <img src="assets/img/unik/04.jpg" class="cover unik" alt="Capa de publicação editorial">
+                        <img src="assets/img/unik/05.jpg" class="cover unik" alt="Capa de publicação editorial">
+                        <img src="assets/img/unik/06.jpg" class="cover unik" alt="Capa de publicação editorial">
+                        <img src="assets/img/unik/07.jpg" class="cover unik" alt="Capa de publicação editorial">
+                        <img src="assets/img/unik/08.jpg" class="cover unik" alt="Capa de publicação editorial">
+                        <img src="assets/img/unik/09.jpg" class="cover unik especial" alt="Capa de publicação editorial">
+                        <img src="assets/img/unik/10.jpg" class="cover unik" alt="Capa de publicação editorial">
+                        <img src="assets/img/unik/11.jpg" class="cover unik" alt="Capa de publicação editorial">
+                        <img src="assets/img/unik/12.jpg" class="cover unik" alt="Capa de publicação editorial">
+                        <img src="assets/img/unik/13.jpg" class="cover unik" alt="Capa de publicação editorial">
+                        <img src="assets/img/unik/14.jpg" class="cover unik" alt="Capa de publicação editorial">
 
                     </div>
 
@@ -319,12 +328,12 @@
 
                     <div class="editorial-row">
 
-                        <img src="assets/img/anativa/01.jpg" class="cover nativa">
-                        <img src="assets/img/anativa/02.jpg" class="cover nativa">
-                        <img src="assets/img/anativa/03.jpg" class="cover nativa">
-                        <img src="assets/img/anativa/04.jpg" class="cover nativa">
-                        <img src="assets/img/anativa/05.jpg" class="cover nativa">
-                        <img src="assets/img/anativa/06.jpg" class="cover nativa">
+                        <img src="assets/img/anativa/01.jpg" class="cover nativa" alt="Capa de publicação editorial">
+                        <img src="assets/img/anativa/02.jpg" class="cover nativa" alt="Capa de publicação editorial">
+                        <img src="assets/img/anativa/03.jpg" class="cover nativa" alt="Capa de publicação editorial">
+                        <img src="assets/img/anativa/04.jpg" class="cover nativa" alt="Capa de publicação editorial">
+                        <img src="assets/img/anativa/05.jpg" class="cover nativa" alt="Capa de publicação editorial">
+                        <img src="assets/img/anativa/06.jpg" class="cover nativa" alt="Capa de publicação editorial">
 
                     </div>
 
@@ -357,7 +366,7 @@
 
                 <a class="btn"
                    href="https://www.behance.net/"
-                   target="_blank">
+                   target="_blank" rel="noopener noreferrer">
 
                     Ver todos os projetos →
 
@@ -369,7 +378,7 @@
 
 <a class="behance-item"
 href="https://www.behance.net/gallery/253033581/Magnus-Pizzas-Projeto-Completo"
-target="_blank">
+target="_blank" rel="noopener noreferrer">
 
     <img src="assets/img/behance/magnus.jpg" alt="Magnus">
 
@@ -380,7 +389,7 @@ target="_blank">
 </a>
 <a class="behance-item"
 href="https://www.behance.net/gallery/86209221/Delfino"
-target="_blank">
+target="_blank" rel="noopener noreferrer">
 
     <img src="assets/img/behance/delfino.jpg" alt="Delfino">
 
@@ -391,7 +400,7 @@ target="_blank">
 </a>
 <a class="behance-item"
 href="https://www.behance.net/gallery/70090065/Heroes"
-target="_blank">
+target="_blank" rel="noopener noreferrer">
 
     <img src="assets/img/behance/heroes.jpg" alt="Heroes">
 
@@ -402,7 +411,7 @@ target="_blank">
 </a>
 <a class="behance-item"
 href="https://www.behance.net/gallery/70087183/Sushi-Kan"
-target="_blank">
+target="_blank" rel="noopener noreferrer">
 
     <img src="assets/img/behance/sushi-kan.png" alt="Sushi Kan">
 
@@ -563,15 +572,15 @@ target="_blank">
 
     <!-- ================= LIGHTBOX ================= -->
 
-    <div class="lightbox" id="lightbox">
+    <div class="lightbox" id="lightbox" aria-hidden="true">
 
-        <span class="close">&times;</span>
+        <button class="close" type="button" aria-label="Fechar imagem">&times;</button>
 
-        <span class="prev">&#10094;</span>
+        <button class="prev" type="button" aria-label="Imagem anterior">&#10094;</button>
 
         <img id="lightbox-img" alt="Imagem ampliada">
 
-        <span class="next">&#10095;</span>
+        <button class="next" type="button" aria-label="Próxima imagem">&#10095;</button>
 
     </div>
 
